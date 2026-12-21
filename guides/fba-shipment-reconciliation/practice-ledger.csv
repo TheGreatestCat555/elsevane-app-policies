@@ -1,0 +1,3 @@
+eventId,referenceId,fnsku,sku,condition,date,eventType,quantity
+EX-L1,EX-A,DEMO-19,CUP,SELLABLE,2026-02-01,Receipts,8
+EX-L2,EX-B,DEMO-19,CUP,SELLABLE,2026-02-01,Receipts,7

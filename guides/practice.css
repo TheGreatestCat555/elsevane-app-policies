@@ -1,0 +1,14 @@
+/* Self-contained printable teaching examples */
+.practice{scroll-margin-top:1rem;margin:2rem 0;padding:clamp(1rem,4vw,2rem);border:1px solid var(--line);border-radius:1rem;background:#fff;color:var(--ink);overflow-wrap:anywhere}
+.practice h2{margin:0 0 .75rem;font-size:clamp(1.35rem,4vw,1.85rem);line-height:1.2}
+.practice li{margin:.42rem 0}
+.practice ol{padding-left:1.45rem}
+.practice a{font-weight:700;text-underline-offset:.2em}
+.practice summary{cursor:pointer;font-weight:700;padding:.65rem 0}
+.practice details{border-block:1px solid var(--line)}
+.practice summary:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.practice .practice-note{font-size:1rem;margin-bottom:0}
+.practice .practice-links{display:flex;flex-wrap:wrap;gap:1rem;margin:1rem 0 0}
+.practice .practice-links a{padding:.6rem 1rem;border:1px solid var(--ink);border-radius:.45rem;text-decoration:none}
+.practice .practice-links a:hover{background:#eff3f0}
+@media print{.practice{break-inside:avoid}.practice .practice-links{display:none}}

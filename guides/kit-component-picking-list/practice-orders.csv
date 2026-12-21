@@ -1,0 +1,4 @@
+source,order_id,line_id,kit_id,variant_id,quantity,status
+practice,EX-01,1,EX-KIT,blue,5,ready
+practice,EX-02,1,EX-KIT,blue,7,ready
+practice,EX-03,1,EX-KIT,blue,2,cancelled

@@ -1,0 +1,4 @@
+kit_id,variant_id,name,component_id,quantity,unit
+EX-KIT,blue,Blue kit,EX-R,3,each
+EX-KIT,blue,Blue kit,EX-C,2,each
+EX-KIT,blue,Blue kit,EX-B,1,each

@@ -1,0 +1,2 @@
+reimbursementId,originalId,shipmentId,evidence,fnsku,sku,condition,date,quantity,cashQuantity,inventoryQuantity,amount,currency
+EX-R1,,EX-B,Fictional reference to B,DEMO-19,CUP,SELLABLE,2026-02-03,2,2,0,12.00,USD
