@@ -12,3 +12,11 @@
 .practice .practice-links a{padding:.6rem 1rem;border:1px solid var(--ink);border-radius:.45rem;text-decoration:none}
 .practice .practice-links a:hover{background:#eff3f0}
 @media print{.practice{break-inside:avoid}.practice .practice-links{display:none}}
+
+.practice .lesson{display:grid;grid-template-columns:minmax(140px,32%) minmax(0,1fr);gap:1.3rem;align-items:center;padding-block:1.5rem;border-bottom:1px solid var(--line);margin-bottom:1rem}
+.practice .lesson video{display:block;width:100%;height:auto;aspect-ratio:9/16;border-radius:14px;background:#101e28;justify-self:center}
+.practice .lesson .lesson-length{letter-spacing:.08em;font-size:.78rem;font-weight:700;margin:0 0 .65rem}
+.practice .lesson h3{font-size:1.32rem;line-height:1.25;margin:0}
+.practice .lesson p{margin:.75rem 0;font-size:1rem;line-height:1.55}
+@media(max-width:680px){.practice .lesson{grid-template-columns:minmax(0,1fr)}.practice .lesson video{max-width:260px}}
+@media print{.practice .lesson{display:block}.practice .lesson video,.lesson-length{display:none}}
