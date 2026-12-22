@@ -13,4 +13,4 @@
     u.searchParams.set('referrer',ref.toString());
     a.href=u.href;
   }
-})([["com.elsevane.fbaresolutionaudit","fba",["sellerstack","commercecaffeine","sellershowcase"]],["com.elsevane.kitpick","kits",["makerweekly","craftguild","commercecaffeine"]],["com.sku.redirectmapper","sku",["commercecaffeine","ecomlu","migrationpartner"]]]);
+})([["com.elsevane.fbaresolutionaudit","fba",["sellerstack","commercecaffeine","sellershowcase"]],["com.elsevane.kitpick","kits",["makerweekly","craftguild","commercecaffeine"]],["com.sku.redirectmapper","sku",["commercecaffeine","ecomlu","migrationpartner","seotoolsdirectory"]]]);
