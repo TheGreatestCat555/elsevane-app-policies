@@ -1,0 +1,5 @@
+Handle,Title,Variant SKU,Published,Status
+tee-red,Red tee,TEE-R,TRUE,active
+tee-blue,Blue tee,TEE-B,TRUE,active
+cotton-cap,Cotton cap,CAP-R,TRUE,active
+cotton-cap,,CAP-B,,

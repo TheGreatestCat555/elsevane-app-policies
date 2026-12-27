@@ -1,0 +1,7 @@
+ID,Type,SKU,Name,Parent,URL
+101,variable,,Tee,,https://store.example.test/product/tee/
+102,variation,TEE-R,Red tee,id:101,
+103,variation,TEE-B,Blue tee,id:101,
+201,variable,,Cap,,https://store.example.test/product/cap/
+202,variation,CAP-R,Red cap,id:201,
+203,variation,CAP-B,Blue cap,id:201,
