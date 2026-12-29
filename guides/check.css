@@ -1,0 +1,17 @@
+.practice .check-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem;margin:1.25rem 0}
+.practice .check-grid label{display:flex;flex-direction:column;justify-content:space-between;gap:.4rem;min-width:0;font-weight:600;line-height:1.4;font-size:1rem}
+.practice .check-grid :is(input,select){box-sizing:border-box;max-width:100%;width:100%;min-width:0;min-height:48px;font:inherit;background:white;color:var(--ink);border:1px solid var(--muted);border-radius:.45rem;padding:.65rem}
+.practice .check-grid [aria-invalid=true]{border:2px solid #9e301a;background:#fff3ee}
+.practice .check-fields output{display:block;padding:1rem;border-left:.3rem solid var(--ink);background:var(--paper);font-weight:700;line-height:1.45}
+.practice .check-fields button{cursor:pointer;color:var(--ink);background:none;min-height:44px;padding:.3rem .1rem;font:inherit;font-size:1rem;text-decoration:underline;text-underline-offset:.18em;border:0}
+.practice .check-fields :focus-visible{outline:3px solid #9f5e18;outline-offset:3px}
+.practice .check-fields[hidden]{display:none}
+.practice .check-offer{font-size:1rem;border-top:1px solid var(--line);padding-top:1rem}
+.practice .practice-links a:first-child{background:var(--ink);color:white}
+@media print{.practice .check-fields button{display:none}}
+#quick-check label{align-items:stretch;flex-wrap:nowrap}
+#quick-check .check-offer{margin:.6rem 0}
+#quick-check .check-fields+details{font-size:1rem}
+#quick-check .check-grid{margin:.8rem 0;gap:.75rem}
+@media(min-width:340px){#quick-check[data-kind=kits] .check-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#quick-check[data-kind=kits] label:last-child{grid-column:1/-1}}
+@media(max-width:600px){#quick-check{font-size:1rem;line-height:1.5}#quick-check .practice-links{gap:.4rem}#quick-check .practice-links a{font-size:1rem;padding:.65rem .8rem}}
